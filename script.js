@@ -59,7 +59,7 @@
   const setPomodoro = document.getElementById("setPomodoro");
   const setShort = document.getElementById("setShort");
   const setLong = document.getElementById("setLong");
-  const setInterval = document.getElementById("setInterval");
+  const intervalInput = document.getElementById("setInterval");
   const autoBreak = document.getElementById("autoBreak");
   const autoPomodoro = document.getElementById("autoPomodoro");
   const soundSelect = document.getElementById("soundSelect");
@@ -342,7 +342,7 @@
     setPomodoro.value = state.settings.pomodoro;
     setShort.value = state.settings.short;
     setLong.value = state.settings.long;
-    setInterval.value = state.settings.interval;
+    intervalInput.value = state.settings.interval;
     autoBreak.checked = state.settings.autoBreak;
     autoPomodoro.checked = state.settings.autoPomodoro;
     soundSelect.value = state.settings.sound;
@@ -357,7 +357,7 @@
     state.settings.pomodoro = clamp(setPomodoro.value, 1, 180, DEFAULTS.pomodoro);
     state.settings.short = clamp(setShort.value, 1, 60, DEFAULTS.short);
     state.settings.long = clamp(setLong.value, 1, 60, DEFAULTS.long);
-    state.settings.interval = clamp(setInterval.value, 1, 12, DEFAULTS.interval);
+    state.settings.interval = clamp(intervalInput.value, 1, 12, DEFAULTS.interval);
     state.settings.autoBreak = autoBreak.checked;
     state.settings.autoPomodoro = autoPomodoro.checked;
     state.settings.sound = soundSelect.value;
